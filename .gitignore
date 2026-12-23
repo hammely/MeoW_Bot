@@ -1,0 +1,25 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Секреты
+.env
+
+# Кэш и временные файлы
+cache/
+temp/
+
+# База данных (если хотите не хранить в Git)
+database/*.db
+database/*.db-wal
+database/*.db-shm
+database/*.db-journal
+
+# Логи
+*.log
